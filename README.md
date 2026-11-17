@@ -377,7 +377,7 @@ results/                  ignored runtime outputs
 
 **01/10/2026** FedGB supports reporting client macro metrics.
 
-Tips: [finacial graph](https://arxiv.org/pdf/2608.15177)
+Tips: [finacial graph 1](https://arxiv.org/pdf/2608.15177)  [finacial graph 3](https://arxiv.org/pdf/2610.35298)
 
 
 ## Citation, Acknowledgement, and License
