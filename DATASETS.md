@@ -42,7 +42,7 @@ All algorithms consume these formats through the shared loader in `fedgb/data/re
 
 ## Release Archive
 
-The public dataset consists of `FedGB-datasets-v1.0.0.tar.zst` and `SHA256SUMS`. It contains the 16 downloadable variants and excludes EICU-Het and EICU-Hom. Download both files from the [FedGB Google Drive folder](https://drive.google.com/drive/folders/1EoSEs8UYkjR4Ve2RDqYxwbE-6pO9y9K7?usp=sharing), then verify the archive before extraction with `sha256sum -c SHA256SUMS`.
+The public dataset consists of `FedGB-datasets-v1.0.0.tar.zst` and `SHA256SUMS`. It contains the 16 downloadable variants and excludes EICU-Het and EICU-Hom. Download both files from the [FedGB dataset folder on Google Drive](https://drive.google.com/drive/folders/1WRVATsbE64Nehd_ZBrnpoCeuZcAISLBV?usp=sharing), then verify the archive before extraction with `sha256sum -c SHA256SUMS`.
 
 The archive must pass `PYTHONPATH=. python scripts/verify/validate_datasets.py` without modifying any dataset file. The validator reports absent EICU builds as skipped.
 
